@@ -1,4 +1,4 @@
-/* Base limpia sin CSS predefinido */
+
 *,
 *::before,
 *::after {
@@ -27,7 +27,6 @@ body {
     line-height: 1.5;
 }
 
-/* Cabecera blanca y azul */
 .site-header {
     background-color: var(--blanco);
     border-bottom: 2px solid var(--azul-borde);
@@ -56,7 +55,6 @@ body {
     display: block;
 }
 
-/* Navegacion y botones originales en su lugar */
 .main-nav .nav-list {
     list-style: none;
     display: flex;
@@ -110,7 +108,7 @@ input[type="submit"]:hover {
     border-color: var(--azul-oscuro);
 }
 
-/* Contenedor principal y tarjetas */
+
 main {
     max-width: 1200px;
     margin: 28px auto;
@@ -162,7 +160,7 @@ h3 {
     font-size: 0.9rem;
 }
 
-/* Formularios (incluyendo login) */
+
 form {
     background-color: var(--blanco);
     border: 1px solid var(--azul-borde);
@@ -214,7 +212,6 @@ select:focus {
     box-shadow: 0 0 0 3px rgba(0, 149, 255, 0.18);
 }
 
-/* Mensajes y listados dinamicos */
 .mensaje {
     padding: 12px 16px;
     border-radius: 8px;
@@ -254,7 +251,7 @@ select:focus {
     border-radius: 8px;
 }
 
-/* Formularios (incluyendo login y alta de usuario) */
+
 form {
     background-color: var(--blanco);
     border: 1px solid var(--azul-borde);

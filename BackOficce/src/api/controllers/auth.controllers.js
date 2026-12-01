@@ -91,7 +91,7 @@ export const getAdminUser = async (req, res) => {
 // Funcionalidad logout
 export const destroySession = (req, res) => {
 
-    // 1. Destruye la sesion
+    // 1. Destruye la session
     req.session.destroy((err) => {
 
         // Si saltara algun error 

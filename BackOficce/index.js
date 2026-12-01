@@ -14,7 +14,7 @@ import session from "express-session";
 /*==================
     Config
 ==================*/
-// Creamos una instancia de aplicacion de express, app contendra ahora todos los metodos que necesitaremos para crear un servidor
+// Creamos una instancia de aplicacion de express, app contendra ahora todos los metodos que necesitaremos para crear un servidfor
 const app = express(); 
 const { port, session_key } = environments;
 const PORT = port;
