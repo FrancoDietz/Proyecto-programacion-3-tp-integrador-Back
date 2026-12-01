@@ -1,20 +1,17 @@
 <%- include("partials/head.ejs") %>
 <%- include("partials/header.ejs") %>
 
-
-
     <main>
         <!-- Formulario POST product -->
+        <h3><%= about %></h3>
         <section class="createProduct-container">
-
-            <h3><%= about %></h3>
 
             <form id="createProductForm">
 
-                <label for="categoryProd">Categoria</label>
+                <label for="categoryProd">Categoría</label>
                 <select name="category" id="categoryProd" required>
-                    <option value="food">Comida</option>
-                    <option value="drink">Bebida</option>
+                    <option value="aires">Aire Acondicionado</option>
+                    <option value="ventiladores">Ventilador</option>
                 </select>
 
                 <label for="imageProd">Imagen</label>
@@ -30,7 +27,24 @@
 
             </form>
 
+            <form id="createuserform" method="post" action="/api/users/">
+                <label for="nameUser">Nombre</label>
+                <input type="text" name="name" id="nameUser" required>
+
+                <label for="emailUser">Email</label>
+                <input type="email" name="email" id="emailUser" required>
+
+                <label for="passwordUser">Password</label>
+                <input type="password" name="password" id="passwordUser" required>
+
+                <button type="submit">Crear usuario</button>
+            </form>
+
         </section>
+
+        <% if (typeof message !== "undefined") { %>
+            <p class="mensaje exito centrado"><%= message %></p>
+        <% } %>
 
         <section id="contenedor-productos"></section>
     </main>

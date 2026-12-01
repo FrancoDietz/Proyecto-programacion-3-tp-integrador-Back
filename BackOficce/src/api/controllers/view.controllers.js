@@ -40,9 +40,19 @@ export const vistaConsultar = (req, res) => {
 export const vistaCrear = (req, res) => {
     res.render("post", {
         title: "Crear",
-        about: "Crear producto"
+        about: "Creacion productos y usuarios"
     });
 }
+
+
+// Vista crear usuario
+export const vistaCrearUser = (req, res) => {
+    res.render("createUser", {
+        title: "Crear usuario",
+        about: "Crear usuario admin"
+    });
+}
+
 
 
 // Vista modificar

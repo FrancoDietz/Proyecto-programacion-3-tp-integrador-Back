@@ -1,12 +1,14 @@
 <body>
     
-    <header>
+    <header class="site-header">
         <div class="logo-container">
-            <img class="logo-header" src="/img/logo.jpg" alt="logo">
+            <a href="/dashboard/principal" aria-label="Inicio Climatización">
+                <img class="logo-header" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_mXFFb8-CzJagrQ8QyWetPctTMOukDRLNbfVZEXEDbg&s=10" alt="logo">
+            </a>
         </div>
 
-        <nav>
-            <ul>
+        <nav class="main-nav">
+            <ul class="nav-list">
                 <li class="li-header">
                     <a href="/dashboard/principal">Principal</a>
                 </li>
@@ -26,6 +28,7 @@
                 <li class="li-header">
                     <a href="/dashboard/eliminar">Eliminar</a>
                 </li>
+
                 <li class="li-header" id="logout-container">
                     <form action="/logout" method="POST">
                         <input type="submit" value="Logout" id="btn-logout">
